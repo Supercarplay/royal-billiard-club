@@ -1,0 +1,115 @@
+html, body{
+    display: flex;
+    font-family: "bignoodletitling";
+    background: gray;
+}
+
+.school-banner{
+    background: url(../images/school_billiard.png) grey;
+    background-blend-mode: multiply, normal;
+    display: flex;
+    min-height: 750px;
+    width: 100%;
+    align-items: flex-start;
+    flex-direction: column;
+    color: #bb8b42;
+    background-size: cover;
+    text-align: center;
+}
+.text-schl{
+    margin-top: 20px;
+    border: 5px solid black;
+    border-radius: 25px;
+    background: rgb(69, 69, 69);
+    height: auto;
+    width: 100%;
+    padding: 5px;
+}
+.text-schl>h4{
+    color: #bb8b42;
+}
+.price-list{width: 100%;}
+
+.trening{
+    border: 5px solid #bb8b42;
+    border-radius: 25px;
+    width: 600px;
+    padding: 5px;
+    min-height: 510px;
+    height: auto;
+    margin: 10px;
+    text-align: center;
+    background: rgb(80, 80, 80);
+    font-weight: 600;
+    color: #bb8b42;
+}
+.trening>h4{
+    color: #c59245;
+    margin-top: 25px;
+    font-weight: 800;
+}
+.trening>h2{
+    color: #c59245;
+    font-size: 40px;
+    font-weight: 900;
+}
+.trening>h3{
+    margin-top: 25px;
+    font-size: 30px;
+}
+
+.sportsman{
+    margin-top: 400px;
+    margin: 5px;
+    display: flex;
+    border: 5px solid black;
+    background: rgb(69, 69, 69);
+    border-radius: 25px;
+    height: auto;
+    min-height: 395px;
+    width: auto;
+    max-width: 600px;
+    color: #bb8b42;
+}
+.about{
+    margin-left: 15px;
+    margin-right: 10px;
+    text-align: center;
+    padding: 5px;
+}
+
+.sportsman>img{
+    min-height: 350px;
+    border-radius: 25px;
+    margin: 5px;
+    align-items: left;
+    width: 262.5px;
+}
+.sportsmans{
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.sportsmans span{
+    width: 300px;
+    height: 5px;
+    background: #bb8b42;
+    display: inline-block;
+    color: black;
+    margin-left: calc(50% - 150px);
+    top: -30px;
+}
+
+
+@media only screen and (max-width: 768px){
+    body{
+        font-size: 16px;
+    }
+    
+}
+@media only screen and (max-width: 1140px){
+    .trening{
+        min-height: auto;
+    }
+}

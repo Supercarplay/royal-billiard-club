@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../CSS\bootstrap.min.css">
+    <link rel="stylesheet" href="../CSS\bxslider.css">
+    <link rel="stylesheet" href="../CSS\icon-font.min.css">
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="../CSS/menu.css">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/2.0.0/jquery.min.js"></script>
+    <script src="../JavaScript\jquery-2.1.1.js"></script>
+    <script src="../JavaScript\bootstrap.min.js"></script>
+    <script src="../JavaScript\bxslider.js"></script>
+    <script src="../JavaScript/script.js"></script>
+    <title>(УЧЕБНЫЙ ПРОЕКТ)Сайт Бильярдного Клуба "Royal"</title>
+    <link rel="shortcut icon" href="../images/royal1.png">
+</head>
+<body>
+    <div class="topheader col-12">
+        <div class="container">
+            <div class="row">
+                <header class="header col-2.5">
+                    <div class="logo">
+                        <a href="../index.html">
+                            <img src="../images\ROYAL1.png" alt="Значок клуба">
+                        </a>
+                    </div>
+                </header>
+                <div class="home col-2.5">
+                    <a href="../index.html">
+                        <h3>Главная</h3>
+                    </a>
+                </div>
+                <div class="tournament col-2.5">
+                    <a href="../index.html#tournament">
+                        <h3>Турниры</h3>
+                    </a>
+                </div>
+                <div class="school_billiards col-2.5">
+                    <a href="../school_billiards/index.html"><h3>Школа бильярда</h3></a>
+                </div>
+                <div class="gallery col-2.5">
+                    <a href="#">
+                        <h3>Галерея</h3>
+                    </a>
+                </div>
+                <div class="menu">
+                    <a class="primary-nav-trigger" href="#0">
+                        <span class="menu-icon"></span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <nav>
+        <ul class="primary-nav">
+          <li><a href="../index.html">Главная</a></li>
+          <li><a href="../index.html#tournament">Турниры</a></li>
+          <li><a href="../school_billiards/index.html">Школа бильярда</a></li>
+          <li><a href="gallery/index.html">Галерея</a></li>
+        </ul>
+    </nav>
+    <main class="main-content">
+        <section class="albums-content">
+            <div class="container">
+                <div class="row albums">
+                    <div class="col-lg-4">
+                        <div class="local центр album" id="local" onclick="showHideDiv('foto-local');">
+                            <h1>Наши турниры</h1>
+                        </div>
+                    </div>
+                    <div class="col-lg-4">
+                        <div class="Field_trips центр album" id="Field_trips" onclick="showHideDiv('foto-Field-trips');">
+                            <h1>Выездные турниры</h1>
+                        </div>
+                    </div>
+                    <div class="col-lg-4">
+                        <div class="New_generation центр album" id="New_generation" onclick="showHideDiv('foto-New_generation');">
+                            <h1>Подрастяющее поколение</h1>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="contact">
+            <div class="column">
+                <div class="time">
+                    <h2>Время работы: с 12.00 до 2.00 часов</h2>
+                </div>
+                <div class="contact-phone">
+                    <h2>Номера телефона:</h2>
+                    <h3>+7(901)***-**-**</h3>
+                    <div class="vk"><img src="../images/icon-vk.png" alt=""></div>
+                    <h2>Адрес: г. Ангарск, ***-квартал, **</h2>
+                </div>
+                <div class="map">
+                    <script type="text/javascript" charset="utf-8" async src="https://api-maps.yandex.ru/services/constructor/1.0/js/?um=constructor%3Aa2ab7e02819524bd1805ef746634be83eaa17ff67fbb7ec697829c54abe3b3b2&amp;width=100%25&amp;height=400&amp;lang=ru_RU&amp;scroll=true"></script>
+                </div>
+                <div class="made">
+                    <p>Сайт создан ShDm</p>
+                </div>
+            </div>
+        </section>
+    </main>
+    <div class="foto-local col-lg-12" id="foto-local" >
+        <div class="container">
+            <div class="row центр">
+                <h1>Наши турниры</h1>
+                <div class="крест" onclick="showHideDiv('foto-local');">
+                    <span class="прямо"></span>
+                    <span class="вверх"></span>
+                </div>
+            </div>
+            <div class="row центр">
+                
+            </div>
+        </div>
+    </div>
+    <div class="foto-Field-trips col-lg-12" id="foto-Field-trips" >
+        <div class="container">
+            <div class="row центр">
+                <h1>Выездные турниры</h1>
+                <div class="крест" onclick="showHideDiv('foto-Field-trips');">
+                    <span class="прямо"></span>
+                    <span class="вверх"></span>
+                </div>
+            </div>
+            <div class="row центр">
+                
+            </div>
+        </div>
+    </div>
+    <div class="foto-New_generation col-lg-12" id="foto-New_generation" >
+        <div class="container">
+            <div class="row центр">
+                <h1>Подрастающее поколение</h1>
+                <div class="крест" onclick="showHideDiv('foto-New_generation');">
+                    <span class="прямо"></span>
+                    <span class="вверх"></span>
+                </div>
+            </div>
+            <div class="row центр">
+                <img src="../images/NoPhoto.png" alt="">
+                <img src="../images/NoPhoto.png" alt="">
+            </div>
+        </div>
+    </div>
+</body>
+</html>
